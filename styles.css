@@ -528,11 +528,11 @@ section {
 .testimonial-author h4 {
     margin-bottom: 0.25rem;
     font-size: 1.1rem;
-    color: var(--dark-color);
+    color: var(--text-primary);
 }
 
 .testimonial-author span {
-    color: var(--gray-color);
+    color: var(--text-secondary);
     font-size: 0.9rem;
 }
 
@@ -621,8 +621,8 @@ section {
 
 /* フッター */
 .footer {
-    background-color: #1a1a2e;
-    color: #f8f9fa;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
     padding: 5rem 0 0;
 }
 
@@ -634,18 +634,18 @@ section {
 }
 
 .footer-about .logo {
-    color: white;
+    color: var(--text-primary);
     margin-bottom: 1.5rem;
 }
 
 .footer p {
-    color: #adb5bd;
+    color: var(--text-secondary);
     margin-bottom: 1.5rem;
     line-height: 1.7;
 }
 
 .footer-links h4 {
-    color: white;
+    color: var(--text-primary);
     font-size: 1.25rem;
     margin-bottom: 1.5rem;
     position: relative;
@@ -667,13 +667,13 @@ section {
 }
 
 .footer-links a {
-    color: #adb5bd;
+    color: var(--text-secondary);
     transition: var(--transition);
     display: inline-block;
 }
 
 .footer-links a:hover {
-    color: white;
+    color: var(--text-primary);
     transform: translateX(5px);
 }
 
@@ -689,9 +689,9 @@ section {
     justify-content: center;
     width: 40px;
     height: 40px;
-    background-color: rgba(255, 255, 255, 0.1);
+    background-color: var(--bg-tertiary);
     border-radius: 50%;
-    color: white;
+    color: var(--text-primary);
     font-size: 1.1rem;
     transition: var(--transition);
 }
@@ -703,9 +703,9 @@ section {
 
 .footer-bottom {
     padding: 1.5rem 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-top: 1px solid var(--border-color);
     text-align: center;
-    color: #adb5bd;
+    color: var(--text-secondary);
     font-size: 0.9rem;
 }
 
